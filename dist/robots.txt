@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashutoshrathor.netlify.app/sitemap.xml
